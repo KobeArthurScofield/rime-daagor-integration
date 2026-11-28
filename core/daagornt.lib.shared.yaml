@@ -1,6 +1,6 @@
 # RIME: Shared component library for Daagor Integration
 # encoding: utf-8#
-# Ver: 1.26.035.0
+# Ver: 1.26.332.0
 #
 
 engines:
@@ -39,7 +39,7 @@ history:
   closing_tips: 【歷史】
   size: 5
   input: prev
-  initial_quality: 15
+  initial_quality: 1.0
 
 key_binder:
   import_preset: default

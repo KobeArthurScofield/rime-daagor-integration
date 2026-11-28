@@ -1,6 +1,6 @@
 # RIME: Shared component library for Daagor Integration
 # encoding: utf-8#
-# Ver: 1.26.215.0
+# Ver: 1.26.332.0
 #
 
 engines:
@@ -41,7 +41,7 @@ history:
   closing_tips: 【歷史】
   size: 10
   input: prev
-  initial_quality: 15
+  initial_quality: 1.0
 
 extchar:
   enable_charset_filter: false
@@ -54,7 +54,7 @@ extchar:
   dictionary: ""
   user_dict: daagorxp.lib.extchar
   db_class: stabledb
-  initial_quality: 1
+  initial_quality: 1.8
   tag: extchar
 
 key_binder:

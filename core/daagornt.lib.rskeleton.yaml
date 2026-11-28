@@ -1,6 +1,6 @@
 # RIME: Schemata basic skeleton library for Daagor Integration
 # encoding: utf-8#
-# Ver: 1.26.035.0
+# Ver: 1.26.332.0
 #
 
 engine:
@@ -19,7 +19,7 @@ translator:
   enable_correction: false # Will map to nearby keys, which may have consequense
   core_word_length: 4
   max_word_length: 7
-  initial_quality: 12
+  initial_quality: 3.2
 
 custom_phrase:
   enable_charset_filter: false
@@ -32,7 +32,7 @@ custom_phrase:
   dictionary: ""
   user_dict: daagornt.custom.custom_phrase
   db_class: stabledb
-  initial_quality: 14
+  initial_quality: 4.0
 
 ascii_phrase:
   enable_charset_filter: false
@@ -45,7 +45,7 @@ ascii_phrase:
   dictionary: ""
   user_dict: daagornt.lib.asciiphrase
   db_class: stabledb
-  initial_quality: 3
+  initial_quality: 3.0
 
 quick_phrase:
   enable_charset_filter: false
@@ -58,7 +58,7 @@ quick_phrase:
   dictionary: ""
   user_dict: daagornt.lib.quickphrase
   db_class: stabledb
-  initial_quality: 3
+  initial_quality: 2.4
   tag: quick_phrase
 
 ascii_char:
@@ -72,7 +72,7 @@ ascii_char:
   dictionary: ""
   user_dict: daagornt.lib.asciichar
   db_class: stabledb
-  initial_quality: 2
+  initial_quality: 2.0
 
 extchar:
   __include: daagornt.lib.shared.yaml:/extchar?
