@@ -41,9 +41,8 @@ jobs:
           cp -rf ./core/customize ./${BASE}/
           cp -rf ./core/daagornt.lib.* ./${BASE}/
           cp -rf ./icon/daagornt.icon.* ./${BASE}/
-          cp -f ./lang-*/daagornt.lib.* ./${BASE}/
-          cp -f ./lang-*/daagornt.rscm.* ./${BASE}/
-          cp -f ./lang-*/README-* ./${BASE}/
+          cp -rf ./lang-* ./${BASE}/
+          rm -f ./${BASE}/*.info
           ls -al ./${BASE}/
       
       - name: Copy extension files
