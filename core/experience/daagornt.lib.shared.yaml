@@ -1,6 +1,6 @@
 # RIME: Shared component library for Daagor Integration
 # encoding: utf-8#
-# Ver: 1.26.332.0
+# Ver: 1.26.361.0
 #
 
 engines:
@@ -105,6 +105,8 @@ editor:
 
 ascii_composer:
   good_old_caps_lock: true
+  inline_uppercase: false
+  inline_keypad: false
   switch_key:
     Shift_L: inline_ascii
     Shift_R: inline_ascii

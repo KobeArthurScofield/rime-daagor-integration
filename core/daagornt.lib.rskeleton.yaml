@@ -1,6 +1,6 @@
 # RIME: Schemata basic skeleton library for Daagor Integration
 # encoding: utf-8#
-# Ver: 1.26.332.0
+# Ver: 1.26.361.0
 #
 
 engine:
@@ -20,6 +20,7 @@ translator:
   core_word_length: 4
   max_word_length: 7
   initial_quality: 3.2
+  max_sentences: 2
 
 custom_phrase:
   enable_charset_filter: false

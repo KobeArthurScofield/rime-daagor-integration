@@ -2,7 +2,7 @@
 # coding: utf-8
 #@db/db_name	daagornt.lib.chars
 #@db/db_type	tabledb
-# version: 1.25.286.0
+# version: 1.26.361.0
 #
 # 字集表
 # 該字集表對所有輸入法全局生效，不會區分鍵盤布局并且不會參與拼寫轉換。
@@ -382966,7 +382966,6 @@
 𠭑	STjkhmkhujhu	0
 𠭕	SThmkmkhuhjk	0
 𠭜	SThjhuhmjhhjk	0
-𠭟	pznnn6zznzn
 𠭠	STmjujmjjhmjk	0
 𠭤	STujhmujhmmjk	0
 𠭥	STjuujuhhumkjk	0

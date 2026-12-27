@@ -28,6 +28,7 @@ jobs:
             - `dicts-rime-lmdg-hant.zip`：来自 rime-wanxinag 的最新繁体词库文件
             - `dicts-rime-cantonese.zip`：来自 RIME 粤拼的最新词库文件
             - `grammar-default.zip`：来自 RIME 官方的精简版语法模型
+            - `grammar-rime-cantonese.zip`：来自 rime-cantonese 的粤语语法模型
             - `grammar-lmdg-hans.zip`：来自 rime-wanxiang 的搭配简体词库使用简体语法模型
             - `grammar-lmdg-hant.zip`：来自 rime-wanxiang 的搭配繁体词库使用繁体语法模型
           prerelease: true
@@ -228,6 +229,11 @@ jobs:
         run: |
           curl -L -O -R -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" "https://github.com/amzxyz/rime-wanxiang-data/releases/download/LTS/wanxiang-lts-zh-hant.gram"
           zip -9vr ./grammar-lmdg-hant.zip ./wanxiang-lts-zh-hant.gram
+
+      - name: Pack up rime-cantonese grammar
+        run: |
+          curl -L -O -R -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" "https://github.com/rime/rime-cantonese/raw/refs/heads/main/octagram-cantonese.gram"
+          zip -9vr ./grammar-rime-cantonese.zip ./octagram-cantonese.gram
 
       - name: Upload grammar
         uses: svenstaro/upload-release-action@v2
