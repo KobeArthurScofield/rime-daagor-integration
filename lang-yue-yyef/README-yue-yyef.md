@@ -49,7 +49,7 @@
 
 注意：现在本仓库提供定期更新的打包下载。
 
-- 八股文模型（繁体）： https://github.com/lotem/rime-octagram-data/tree/hant
+- 粵語拼音方案模型： https://github.com/rime/rime-cantonese (octagram-cantonese.gram)
 - 粵語拼音方案词库： https://github.com/rime/rime-cantonese (*.dict.yaml)
 
 ## 致谢
